@@ -150,6 +150,46 @@
       line-height: 1.55;
     }
 
+    /* Experience */
+    .experience-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem 1.75rem;
+    }
+
+    .experience-intro {
+      font-size: 0.96rem;
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+
+    .experience-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .experience-list li {
+      font-size: 0.92rem;
+      color: var(--muted);
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .experience-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .experience-list strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
     /* Booking Bar */
     .booking-box {
       background: var(--surface);
@@ -221,9 +261,8 @@
   <main class="container">
     <header class="hero">
       <div class="photo-frame">
-        <!-- Upload your photo to GitHub and replace "photo.jpg" with its exact filename -->
         <img src="@brandon.vea 20260901_103453.jpg" alt="Brandon Vea — Sports Massage &amp; Rehab"
-     onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=&quot;color:#6c757d;font-size:0.85rem;text-align:center;padding:1rem;&quot;>Add your photo</span>';">
+             onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=&quot;color:#6c757d;font-size:0.85rem;text-align:center;padding:1rem;&quot;>Add your photo</span>';">
       </div>
       <div class="hero-text">
         <p class="eyebrow">Orchard / Somerset • Singapore</p>
@@ -252,11 +291,26 @@
     </section>
 
     <section>
+      <p class="section-label">Experience</p>
+      <div class="experience-card">
+        <p class="experience-intro">
+          With 14 years of hands-on experience in sports and deep tissue massage and a Bachelor of Physiotherapy from Australian Catholic University (ACU, 2016), I work with athletes, lifters, and active individuals in Orchard / Somerset to resolve pain, restore joint mobility, and get back to training without guesswork.
+        </p>
+        <ul class="experience-list">
+          <li><strong>Education &amp; Background</strong> — Bachelor of Physiotherapy, Australian Catholic University (ACU), Class of 2016.</li>
+          <li><strong>14 Years in Sports &amp; Deep Tissue Massage</strong> — Extensive hands-on experience treating training fatigue, soft-tissue tension, and recovery.</li>
+          <li><strong>Musculoskeletal Assessment</strong> — Identifying root causes across joint mechanics, scapular control, and movement patterns.</li>
+          <li><strong>Targeted Rehabilitation</strong> — Combining manual techniques like Muscle Energy Techniques (MET) with progressive strength work.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
       <p class="section-label">Location &amp; Booking</p>
       <div class="booking-box">
         <div>
           <h2>Ready to book a session?</h2>
-          <p>Located in Orchard / Somerset, Singapore.</p>
+          <p>Located at FHYSIO, Delfi Orchard, 402 Orchard Road, #02-01/02 Singapore.</p>
         </div>
         <a class="cta" href="https://wa.me/6588505970">Message on WhatsApp</a>
       </div>
@@ -264,7 +318,7 @@
 
     <footer>
       <span>Brandon Vea</span>
-      <span>Orchard / Somerset, Singapore</span>
+      <span>Delfi Orchard, #02-01/02</span>
     </footer>
   </main>
 </body>
