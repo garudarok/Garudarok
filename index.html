@@ -189,6 +189,85 @@
       color: var(--text);
       font-weight: 600;
     }
+    /* Treatment Process Flowchart */
+    .flowchart {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.45rem;
+    }
+
+    .flow-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left-width: 5px;
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+    }
+
+    .step-badge {
+      flex: 0 0 32px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #fff;
+      margin-top: 0.1rem;
+    }
+
+    .step-content h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      letter-spacing: -0.01em;
+    }
+
+    .step-content p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .flow-arrow {
+      text-align: center;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #9aa2a9;
+      line-height: 1;
+      padding: 0.1rem 0;
+    }
+
+    /* Red → Amber → Lime → Green progression */
+    .step-1 {
+      border-left-color: #d94848;
+      background: #fff7f7;
+    }
+    .step-1 .step-badge { background: #d94848; }
+
+    .step-2 {
+      border-left-color: #e09f2d;
+      background: #fffaf0;
+    }
+    .step-2 .step-badge { background: #e09f2d; }
+
+    .step-3 {
+      border-left-color: #7cb342;
+      background: #f6fbf0;
+    }
+    .step-3 .step-badge { background: #7cb342; }
+
+    .step-4 {
+      border-left-color: #2e8b57;
+      background: #f2faf5;
+    }
+    .step-4 .step-badge { background: #2e8b57; }
 
     /* Booking Bar */
     .booking-box {
@@ -302,6 +381,48 @@
           <li><strong>Tailored Musculoskeletal Assessment</strong> — Thorough assessment to identify root causes specific to the way you move or specific to your sport because each person's movement is individual</li>
           <li><strong>Targeted Rehabilitation</strong> — Combining manual techniques like trigger point therapy, Muscle Energy Techniques (MET) and tailored exercisesthat are unique to your sport or how you move</li>
         </ul>
+      </div>
+    </section>
+        <section>
+      <p class="section-label">Treatment Process</p>
+      <div class="flowchart">
+        <div class="flow-step step-1">
+          <div class="step-badge">1</div>
+          <div class="step-content">
+            <h3>Calm the Pain</h3>
+            <p>Manual techniques such as sports massage and joint mobilisations to ease symptoms and restore initial movement.</p>
+          </div>
+        </div>
+
+        <div class="flow-arrow" aria-hidden="true">↓</div>
+
+        <div class="flow-step step-2">
+          <div class="step-badge">2</div>
+          <div class="step-content">
+            <h3>Retain &amp; Protect</h3>
+            <p>Basic, pain-free exercises to keep the gains from hands-on work—while you modify aggravating activities or unload muscles with braces or tape.</p>
+          </div>
+        </div>
+
+        <div class="flow-arrow" aria-hidden="true">↓</div>
+
+        <div class="flow-step step-3">
+          <div class="step-badge">3</div>
+          <div class="step-content">
+            <h3>Build Strength</h3>
+            <p>As pain settles, we progressively overload your exercises to rebuild capacity and resilience in the injured area.</p>
+          </div>
+        </div>
+
+        <div class="flow-arrow" aria-hidden="true">↓</div>
+
+        <div class="flow-step step-4">
+          <div class="step-badge">4</div>
+          <div class="step-content">
+            <h3>Return to Activity</h3>
+            <p>Training becomes specific to what gave you trouble in the first place—like bending over for back pain or hitting a forehand in tennis.</p>
+          </div>
+        </div>
       </div>
     </section>
 
