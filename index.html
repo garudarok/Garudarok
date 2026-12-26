@@ -1,290 +1,890 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Brandon Vea | Sports Massage &amp; Rehab</title>
-  <style>
-    :root {
-      --bg: #f6f7f8;
-      --surface: #ffffff;
-      --text: #14171a;
-      --muted: #5c656e;
-      --border: #e5e8eb;
-      --accent: #1c3f60;
-      --accent-hover: #2a5680;
-    }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta charset="UTF-8">
 
-    html {
-      scroll-behavior: smooth;
-    }
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
+<title>Brandon Vea | Sports Massage &amp; Rehab</title>
 
-    /* Full-Screen Landing Page Hero */
-    .landing-hero {
-      position: relative;
-      min-height: 88vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      color: #ffffff;
-      background-color: #14273a;
-      /* Replace the URL below with your own image filename (e.g., 'hero-bg.jpg') if uploaded to GitHub */
-      background-image:
-        linear-gradient(135deg, rgba(16, 33, 51, 0.84) 0%, rgba(28, 63, 96, 0.72) 55%, rgba(20, 23, 26, 0.78) 100%),
-        url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1920&q=80');
-      background-size: cover;
-      background-position: center;
-      padding: 1.5rem 1.5rem 2.5rem;
-    }
+<style>
 
-    .nav {
-      width: 100%;
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
+:root {
 
-    .nav-brand {
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: #ffffff;
-      text-decoration: none;
-    }
+--bg: #f6f7f8;
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 1.5rem;
-    }
+--surface: #ffffff;
 
-    .nav-links a {
-      color: rgba(255, 255, 255, 0.85);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
+--text: #14171a;
 
-    .nav-links a:hover {
-      color: #ffffff;
-    }
+--muted: #5c656e;
 
-    .landing-content {
-      width: 100%;
-      max-width: 780px;
-      margin: auto;
-      padding: 3.5rem 0;
-    }
+--border: #e5e8eb;
 
-    .landing-badge {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: #d6e6f5;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      margin-bottom: 1.25rem;
-      backdrop-filter: blur(6px);
-    }
+--accent: #14171a;
 
-    .landing-title {
-      font-size: clamp(2.25rem, 5.5vw, 3.6rem);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      line-height: 1.1;
-      margin-bottom: 1.1rem;
-      max-width: 650px;
-    }
+--accent-hover: #2d3338;
 
-    .landing-subtitle {
-      font-size: clamp(1.02rem, 2vw, 1.18rem);
-      color: rgba(255, 255, 255, 0.86);
-      max-width: 580px;
-      margin-bottom: 2rem;
-      line-height: 1.6;
-    }
+}
 
-    .landing-actions {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.9rem;
-    }
 
-    .cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.85rem 1.7rem;
-      background: var(--accent);
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 999px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
 
-    .cta:hover {
-      background: var(--accent-hover);
-      transform: translateY(-1px);
-    }
+{
+box-sizing: border-box;
 
-    .cta-light {
-      background: #ffffff;
-      color: #14171a;
-    }
+margin: 0;
 
-    .cta-light:hover {
-      background: #eaf1f8;
-      color: #14171a;
-    }
+padding: 0;
 
-    .cta-outline {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.82rem 1.55rem;
-      background: rgba(255, 255, 255, 0.08);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.38);
-      text-decoration: none;
-      border-radius: 999px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      backdrop-filter: blur(4px);
-      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
-    }
+}
 
-    .cta-outline:hover {
-      background: rgba(255, 255, 255, 0.18);
-      border-color: rgba(255, 255, 255, 0.65);
-      transform: translateY(-1px);
-    }
 
-    .scroll-hint {
-      text-align: center;
-      font-size: 0.82rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.7);
-      text-decoration: none;
-      display: inline-block;
-      margin: 0 auto;
-      transition: color 0.15s ease;
-    }
 
-    .scroll-hint:hover {
-      color: #ffffff;
-    }
+body {
 
-    /* Main Content Container */
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 3.5rem 1.5rem 4rem;
-    }
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
-    /* Practitioner Intro Card */
-    .intro-profile {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 1.75rem;
-      margin-bottom: 2.75rem;
-    }
+background: var(--bg);
 
-    .photo-frame {
-      flex: 0 0 156px;
-      width: 156px;
-      height: 156px;
-      border-radius: 16px;
-      overflow: hidden;
-      background: #e9ecef;
-      border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
+color: var(--text);
 
-    .photo-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+line-height: 1.65;
 
-    .intro-text {
-      flex: 1;
-    }
+-webkit-font-smoothing: antialiased;
 
-    .eyebrow {
-      font-size: 0.78rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 0.35rem;
-    }
+}
 
-    .intro-text h2 {
-      font-size: 1.75rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
-      margin-bottom: 0.5rem;
-    }
 
-    .subtitle {
-      font-size: 0.98rem;
-      color: var(--muted);
-    }
 
-    /* Sections */
-    section {
-      margin-top: 2.75rem;
-      scroll-margin-top: 2rem;
-    }
+.container {
 
-    .section-label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 1rem;
-    }
+max-width: 780px;
 
-    /* Service Cards */
-    .services {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
-    }
+margin: 0 auto;
 
-    .card {
-      background: var(--surface);
+padding: 3.5rem 1.5rem 4rem;
+
+}
+
+
+
+/* Hero / Intro */
+
+.hero {
+
+display: flex;
+
+align-items: center;
+
+gap: 2.25rem;
+
+margin-bottom: 3rem;
+
+}
+
+
+
+.photo-frame {
+
+flex: 0 0 180px;
+
+width: 180px;
+
+height: 180px;
+
+border-radius: 20px;
+
+overflow: hidden;
+
+background: #e9ecef;
+
+border: 1px solid var(--border);
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+}
+
+
+
+.photo-frame img {
+
+width: 100%;
+
+height: 100%;
+
+object-fit: cover;
+
+display: block;
+
+}
+
+
+
+.hero-text {
+
+flex: 1;
+
+}
+
+
+
+.eyebrow {
+
+font-size: 0.78rem;
+
+font-weight: 600;
+
+text-transform: uppercase;
+
+letter-spacing: 0.08em;
+
+color: var(--muted);
+
+margin-bottom: 0.5rem;
+
+}
+
+
+
+h1 {
+
+font-size: 2.25rem;
+
+font-weight: 700;
+
+letter-spacing: -0.025em;
+
+line-height: 1.15;
+
+margin-bottom: 0.65rem;
+
+}
+
+
+
+.subtitle {
+
+font-size: 1.05rem;
+
+color: var(--muted);
+
+margin-bottom: 1.25rem;
+
+}
+
+
+
+.cta {
+
+display: inline-flex;
+
+align-items: center;
+
+gap: 0.5rem;
+
+padding: 0.8rem 1.6rem;
+
+background: var(--accent);
+
+color: #fff;
+
+text-decoration: none;
+
+border-radius: 999px;
+
+font-size: 0.95rem;
+
+font-weight: 600;
+
+transition: background 0.15s ease, transform 0.15s ease;
+
+}
+
+
+
+.cta:hover {
+
+background: var(--accent-hover);
+
+transform: translateY(-1px);
+
+}
+
+
+
+/* Sections */
+
+section {
+
+margin-top: 2.75rem;
+
+}
+
+
+
+.section-label {
+
+font-size: 0.8rem;
+
+font-weight: 600;
+
+text-transform: uppercase;
+
+letter-spacing: 0.08em;
+
+color: var(--muted);
+
+margin-bottom: 1rem;
+
+}
+
+
+
+/* Service Cards */
+
+.services {
+
+display: grid;
+
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+gap: 1rem;
+
+}
+
+
+
+.card {
+
+background: var(--surface);
+
+border: 1px solid var(--border);
+
+border-radius: 14px;
+
+padding: 1.4rem;
+
+}
+
+
+
+.card h3 {
+
+font-size: 1.02rem;
+
+font-weight: 600;
+
+margin-bottom: 0.45rem;
+
+letter-spacing: -0.01em;
+
+}
+
+
+
+.card p {
+
+font-size: 0.92rem;
+
+color: var(--muted);
+
+line-height: 1.55;
+
+}
+
+
+
+/* Experience */
+
+.experience-card {
+
+background: var(--surface);
+
+border: 1px solid var(--border);
+
+border-radius: 14px;
+
+padding: 1.5rem 1.75rem;
+
+}
+
+
+
+.experience-intro {
+
+font-size: 0.96rem;
+
+color: var(--text);
+
+margin-bottom: 1rem;
+
+}
+
+
+
+.experience-list {
+
+list-style: none;
+
+display: grid;
+
+gap: 0.65rem;
+
+}
+
+
+
+.experience-list li {
+
+font-size: 0.92rem;
+
+color: var(--muted);
+
+padding-left: 1rem;
+
+position: relative;
+
+}
+
+
+
+.experience-list li::before {
+
+content: "•";
+
+position: absolute;
+
+left: 0;
+
+color: var(--text);
+
+font-weight: 700;
+
+}
+
+
+
+.experience-list strong {
+
+color: var(--text);
+
+font-weight: 600;
+
+}
+
+/* Treatment Process Flowchart */
+
+.flowchart {
+
+display: flex;
+
+flex-direction: column;
+
+align-items: stretch;
+
+gap: 0.45rem;
+
+}
+
+
+
+.flow-step {
+
+display: flex;
+
+align-items: flex-start;
+
+gap: 1rem;
+
+background: var(--surface);
+
+border: 1px solid var(--border);
+
+border-left-width: 5px;
+
+border-radius: 14px;
+
+padding: 1.25rem 1.4rem;
+
+}
+
+
+
+.step-badge {
+
+flex: 0 0 32px;
+
+width: 32px;
+
+height: 32px;
+
+border-radius: 50%;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+font-weight: 700;
+
+font-size: 0.9rem;
+
+color: #fff;
+
+margin-top: 0.1rem;
+
+}
+
+
+
+.step-content h3 {
+
+font-size: 1.02rem;
+
+font-weight: 600;
+
+margin-bottom: 0.25rem;
+
+letter-spacing: -0.01em;
+
+}
+
+
+
+.step-content p {
+
+font-size: 0.92rem;
+
+color: var(--muted);
+
+line-height: 1.5;
+
+}
+
+
+
+.flow-arrow {
+
+text-align: center;
+
+font-size: 1.15rem;
+
+font-weight: 700;
+
+color: #9aa2a9;
+
+line-height: 1;
+
+padding: 0.1rem 0;
+
+}
+
+
+
+/* Soft Slate → Steel → Cerulean → Deep Navy progression */
+
+.step-1 {
+
+border-left-color: #93b4d0;
+
+background: #f5f8fb;
+
+}
+
+.step-1 .step-badge { background: #7a9fbd; }
+
+
+
+.step-2 {
+
+border-left-color: #5b8cb8;
+
+background: #f1f6fa;
+
+}
+
+.step-2 .step-badge { background: #5b8cb8; }
+
+
+
+.step-3 {
+
+border-left-color: #34699a;
+
+background: #edf3f9;
+
+}
+
+.step-3 .step-badge { background: #34699a; }
+
+
+
+.step-4 {
+
+border-left-color: #1c3f60;
+
+background: #e9eff6;
+
+}
+
+.step-4 .step-badge { background: #1c3f60; }
+
+
+
+/* Booking Bar */
+
+.booking-box {
+
+background: var(--surface);
+
+border: 1px solid var(--border);
+
+border-radius: 16px;
+
+padding: 1.75rem;
+
+display: flex;
+
+align-items: center;
+
+justify-content: space-between;
+
+gap: 1.5rem;
+
+flex-wrap: wrap;
+
+}
+
+
+
+.booking-box h2 {
+
+font-size: 1.15rem;
+
+font-weight: 600;
+
+margin-bottom: 0.2rem;
+
+letter-spacing: -0.01em;
+
+}
+
+
+
+.booking-box p {
+
+font-size: 0.95rem;
+
+color: var(--muted);
+
+}
+
+
+
+footer {
+
+margin-top: 3rem;
+
+padding-top: 1.5rem;
+
+border-top: 1px solid var(--border);
+
+font-size: 0.85rem;
+
+color: var(--muted);
+
+display: flex;
+
+justify-content: space-between;
+
+flex-wrap: wrap;
+
+gap: 0.5rem;
+
+}
+
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+.container {
+
+padding: 2.25rem 1.25rem 3rem;
+
+}
+
+
+
+.hero {
+
+flex-direction: column;
+
+align-items: flex-start;
+
+gap: 1.5rem;
+
+}
+
+
+
+.photo-frame {
+
+width: 128px;
+
+height: 128px;
+
+flex: 0 0 128px;
+
+border-radius: 16px;
+
+}
+
+
+
+h1 {
+
+font-size: 1.85rem;
+
+}
+
+
+
+.booking-box {
+
+flex-direction: column;
+
+align-items: flex-start;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main class="container">
+
+<header class="hero">
+
+<div class="photo-frame">
+
+<img src="@brandon.vea 20260901_103453.jpg" alt="Brandon Vea — Sports Massage &amp; Rehab"
+
+onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=&quot;color:#6c757d;font-size:0.85rem;text-align:center;padding:1rem;&quot;>Add your photo</span>';">
+
+</div>
+
+<div class="hero-text">
+
+<p class="eyebrow">Orchard / Somerset • Singapore</p>
+
+<h1>Brandon Vea</h1>
+
+<p class="subtitle">Manual Therapy, Sports &amp; Deep Tissue Massage, and Rehabilitation.</p>
+
+<a class="cta" href="https://wa.me/6588505970">Book via WhatsApp</a>
+
+</div>
+
+</header>
+
+
+
+<section>
+
+<p class="section-label">Services</p>
+
+<div class="services">
+
+<div class="card">
+
+<h3>Sports &amp; Deep Tissue Massage</h3>
+
+<p>Targeted release and joint mobilisations for training recovery, tightness, and tension.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Tailored assessment</h3>
+
+<p>Hands-on assessment tailored specifically for your movement or sport</p>
+
+</div>
+
+<div class="card">
+
+<h3>Rehabilitation</h3>
+
+<p>Sport specific or task specific movement and recovery work to get you back to moving pain-free.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<p class="section-label">Experience</p>
+
+<div class="experience-card">
+
+<p class="experience-intro">
+
+With extensive knowledge from years of practice in sports massage and a Bachelor of Physiotherapy (ACU, 2016), my primary goal is to work together with you to have a better understanding of your aches and pains, improve on those pains and do everything I can to get you back to your training or daily life as soon as possible.
+
+</p>
+
+<ul class="experience-list">
+
+<li><strong>Education &amp; Background</strong> — Bachelor of Physiotherapy, Australian Catholic University (ACU), Class of 2016.</li>
+
+<li><strong>14 Years in Sports &amp; Deep Tissue Massage</strong> — Extensive hands-on experience treating training fatigue, soft-tissue tension, and recovery.</li>
+
+<li><strong>Tailored Musculoskeletal Assessment</strong> — Thorough assessment to identify root causes specific to the way you move or specific to your sport because each person's movement is individual</li>
+
+<li><strong>Targeted Rehabilitation</strong> — Combining manual techniques like trigger point therapy, Muscle Energy Techniques (MET) and tailored exercisesthat are unique to your sport or how you move</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section>
+
+<p class="section-label">Treatment Process</p>
+
+<div class="flowchart">
+
+<div class="flow-step step-1">
+
+<div class="step-badge">1</div>
+
+<div class="step-content">
+
+<h3>Calm the Pain</h3>
+
+<p>Manual techniques such as sports massage and joint mobilisations to ease symptoms and restore initial movement.</p>
+
+</div>
+
+</div>
+
+
+
+<div class="flow-arrow" aria-hidden="true">↓</div>
+
+
+
+<div class="flow-step step-2">
+
+<div class="step-badge">2</div>
+
+<div class="step-content">
+
+<h3>Retain &amp; Protect</h3>
+
+<p>Basic, pain-free exercises to keep the gains from hands-on work—while you modify aggravating activities or unload muscles with braces or tape.</p>
+
+</div>
+
+</div>
+
+
+
+<div class="flow-arrow" aria-hidden="true">↓</div>
+
+
+
+<div class="flow-step step-3">
+
+<div class="step-badge">3</div>
+
+<div class="step-content">
+
+<h3>Build Strength</h3>
+
+<p>As pain settles, we progressively overload your exercises to rebuild capacity and resilience in the injured area.</p>
+
+</div>
+
+</div>
+
+
+
+<div class="flow-arrow" aria-hidden="true">↓</div>
+
+
+
+<div class="flow-step step-4">
+
+<div class="step-badge">4</div>
+
+<div class="step-content">
+
+<h3>Return to Activity</h3>
+
+<p>Training becomes specific to what gave you trouble in the first place—like bending over for back pain or hitting a forehand in tennis.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<p class="section-label">Location &amp; Booking</p>
+
+<div class="booking-box">
+
+<div>
+
+<h2>Ready to book a session?</h2>
+
+<p>Located at FHYSIO, Delfi Orchard, 402 Orchard Road, #02-01/02 Singapore.</p>
+
+</div>
+
+<a class="cta" href="https://wa.me/6588505970">Message on WhatsApp</a>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<span>Brandon Vea</span>
+
+<span>Delfi Orchard, #02-01/02</span>
+
+</footer>
+
+</main>
+
+</body>
+
+</html>
